@@ -1,0 +1,10 @@
+music.db
+music.db-wal
+music.db-shm
+__pycache__/
+*.pyc
+uploads/music/*
+uploads/covers/*
+!uploads/music/.gitkeep
+!uploads/covers/.gitkeep
+.env

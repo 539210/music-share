@@ -1,0 +1,15 @@
+server/music.db
+server/music.db-wal
+server/music.db-shm
+server/__pycache__/
+server/uploads/music/*
+server/uploads/covers/*
+!server/uploads/music/.gitkeep
+!server/uploads/covers/.gitkeep
+server/start_server.bat
+server/.env
+__pycache__/
+cookies.txt
+write_app.py
+fix_*.py
+tmp.py
